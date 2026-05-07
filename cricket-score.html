@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cricket Live Scores</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#222;
+    }
+
+    header{
+      background:#0b3d91;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    nav{
+      background:#062c6b;
+      padding:12px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+    }
+
+    .hero{
+      background:url('https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1400&q=80');
+      background-size:cover;
+      background-position:center;
+      height:300px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      text-align:center;
+    }
+
+    .hero h1{
+      background:rgba(0,0,0,0.6);
+      padding:20px;
+      border-radius:10px;
+      font-size:40px;
+    }
+
+    .container{
+      width:90%;
+      margin:30px auto;
+    }
+
+    .section-title{
+      margin-bottom:20px;
+      color:#0b3d91;
+      font-size:28px;
+    }
+
+    .score-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+      gap:20px;
+    }
+
+    .score-card{
+      background:white;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .score-card:hover{
+      transform:translateY(-5px);
+    }
+
+    .match-type{
+      color:#777;
+      margin-bottom:10px;
+      font-size:14px;
+    }
+
+    .teams{
+      font-size:22px;
+      font-weight:bold;
+      margin-bottom:15px;
+    }
+
+    .score{
+      font-size:18px;
+      color:#0b3d91;
+      margin-bottom:10px;
+    }
+
+    .status{
+      color:green;
+      font-weight:bold;
+    }
+
+    .news-section{
+      margin-top:50px;
+    }
+
+    .news-box{
+      background:white;
+      padding:20px;
+      margin-bottom:15px;
+      border-radius:10px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    footer{
+      background:#0b3d91;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+      .hero h1{
+        font-size:28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Cricket Live Scores</h1>
+    <p>Latest Match Updates & Cricket News</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Live Scores</a>
+    <a href="#">Fixtures</a>
+    <a href="#">Teams</a>
+    <a href="#">News</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Follow Every Ball Live</h1>
+  </section>
+
+  <div class="container">
+
+    <h2 class="section-title">Live Match Scores</h2>
+
+    <div class="score-grid">
+
+      <div class="score-card">
+        <div class="match-type">IPL 2026 - T20</div>
+        <div class="teams">CSK vs MI</div>
+        <div class="score">CSK - 185/6 (20)</div>
+        <div class="score">MI - 120/4 (14)</div>
+        <div class="status">Live Match</div>
+      </div>
+
+      <div class="score-card">
+        <div class="match-type">ODI Series</div>
+        <div class="teams">India vs Australia</div>
+        <div class="score">India - 312/8</div>
+        <div class="score">Australia - 280 All Out</div>
+        <div class="status">India Won by 32 Runs</div>
+      </div>
+
+      <div class="score-card">
+        <div class="match-type">Test Match</div>
+        <div class="teams">England vs Pakistan</div>
+        <div class="score">England - 420</div>
+        <div class="score">Pakistan - 210/3</div>
+        <div class="status">Day 3 - Stumps</div>
+      </div>
+
+    </div>
+
+    <div class="news-section">
+      <h2 class="section-title">Latest Cricket News</h2>
+
+      <div class="news-box">
+        <h3>Virat Kohli Scores Stunning Century</h3>
+        <p>
+          Virat Kohli smashed a brilliant century in the ODI series against Australia
+          leading India to a strong victory.
+        </p>
+      </div>
+
+      <div class="news-box">
+        <h3>IPL 2026 Playoff Race Heats Up</h3>
+        <p>
+          Teams are fighting hard for playoff qualification as the IPL season enters
+          its final stages.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Cricket Live Scores. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
